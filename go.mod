@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/aws/aws-sdk-go-v2 v1.50.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.0
-	github.com/aws/aws-sdk-go-v2/service/cloudformation v1.88.1
+	github.com/aws/aws-sdk-go-v2/service/cloudformation v1.89.0
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.354.0
 	github.com/aws/aws-sdk-go-v2/service/eks v1.107.1
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.0
